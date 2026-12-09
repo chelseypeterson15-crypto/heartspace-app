@@ -1,0 +1,20 @@
+{
+  "name": "heartspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Heartspace – an AI therapy companion where you book sessions with Nia.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "npx serve@latest out"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
